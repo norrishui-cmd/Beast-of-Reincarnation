@@ -8,6 +8,7 @@ An English static guide site for **Beast of Reincarnation**, designed for GitHub
 - `styles.css` - responsive visual styling
 - `script.js` - guide filters and local progress tracker
 - `404.html` - fallback page for GitHub Pages
+- `robots.txt` and `sitemap.xml` - crawl discovery files
 - `.nojekyll` - disables Jekyll processing
 - `.github/workflows/deploy.yml` - GitHub Pages deployment workflow
 
@@ -35,7 +36,7 @@ Then configure your DNS provider according to GitHub Pages documentation.
 ## SEO checklist before publishing
 
 - Replace the placeholder canonical URL in `index.html`.
-- Replace `https://example.com/beast-of-reincarnation-guide/` with your final site URL.
+- Replace every `https://example.com/` canonical, sitemap, and robots URL with your final site URL.
 - Add Google Search Console and Bing Webmaster Tools verification if needed.
 - Update release information whenever storefront dates, preload timing, PC specs, or review embargo details change.
 - Keep spoiler-heavy walkthrough pages separate from spoiler-light release and beginner pages.
